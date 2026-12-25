@@ -1,111 +1,130 @@
-<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
+<!-- ====== ANIMATED HEADER ====== -->
+<img width="100%" alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Vinay%20Bhogal&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Building%20apps%20that%20feel%20effortless&descAlignY=58&animation=fadeIn" />
 
-<h1 align="left">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-  Hi, I'm <strong>Vinay Bhogal</strong>
-</h1>
-
-<h3>Android App Developer | Java • Kotlin • Flutter</h3>
-
-<div align="left">
-  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
-
-  <p>
- I'm a passionate App developer who enjoys transforming ideas into fast, scalable, and visually engaging digital experiences.
-
-From crafting smooth Android applications to building powerful backend systems, I focus on creating products that are:
-
-⚡ Fast
-
-🎯 User-focused
-
-🧩 Scalable
-
-🎨 Cleanly designed
-
-I believe great software isn’t just functional — it should feel effortless and intuitive.
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <a href="mailto:midhunnk2019@gmail.com"><img src="https://img.shields.io/badge/📧_vbhogal5@gmail.com-1e1e2e?style=for-the-badge" /></a>
-    <img src="https://img.shields.io/badge/🤝_Open_to_Collab_(App_Development)-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🥷_Vigilante_(Secret)-1e1e2e?style=for-the-badge" />
-  </p>
-
-<h3>🌐 Socials</h3>
-  
-<p align="left">
-
+<p align="center">
   <a href="https://github.com/Vinay-ops">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+    <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=650&lines=Android+App+Developer;Java+%E2%80%A2+Kotlin+%E2%80%A2+Flutter;B.Tech+IT+Student+from+Mumbai;Turning+ideas+into+real+products" />
   </a>
-
-  <a href="https://www.instagram.com/vinaybhogal">
-    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
-  </a>
-
-  <a href="www.linkedin.com/in/vinay-bhogal-78a623319">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
-  </a>
-
-  <a href="">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logoColor=white" />
-  </a>
-
 </p>
 
+<p align="center">
+  <a href="#-about-me">About</a> •
+  <a href="#-featured-projects">Projects</a> •
+  <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
+  <a href="#-github-stats">Stats</a> •
+  <a href="#-lets-connect">Connect</a>
+</p>
 
-  <img src="https://komarev.com/ghpvc/?username=Midhun-Nk&style=flat-square&color=blue" alt="Profile Visit"/>
-</div>
+<img align="center" width="100%" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif" />
+
+## <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="Waving hand" /> About Me
+
+<img align="right" width="320" alt="Developer animation" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
+
+I'm a passionate app developer who turns ideas into fast, scalable and visually engaging digital experiences, from smooth Android apps to powerful backends.
+
+```kotlin
+object Vinay {
+    val role     = "Android App Developer"
+    val location = "Mumbai, India"
+    val study    = "B.Tech IT (2024-2028)"
+    val builds   = listOf("Fast", "User-focused", "Scalable", "Clean")
+    val belief   = "Great software should feel effortless."
+}
+```
 
 <br clear="all" />
 
+## 🚀 Featured Projects
 
-## 🛠️ Skills
-<p align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<h3>💻 Programming Languages</h3>
+> Click a project to expand it.
 
- <img src="https://skillicons.dev/icons?i=java,python,dart,Kotlin" />
-<br/><br/>
+<details>
+<summary><b>🔍 Parakh</b>: Legal Metrology inspection platform</summary>
+<br/>
 
-</td>
+Helps inspection officers check product packages for compliance using a mobile app, an OCR pipeline and a web dashboard.
 
-<td width="50%" align="center">
-   <h3>📚 Frameworks & Libraries</h3>
-<img src="https://skillicons.dev/icons?i=kotlin,flutter" />
-</td>
+`Flutter` `FastAPI` `PaddleOCR` `OpenCV` `Supabase`
+</details>
 
-</tr>
-<tr>
-<td width="50%" align="center">
-  <h3>🗄️ Databases</h3>
-    <img src="https://skillicons.dev/icons?i=firebase,mysql,postgresql" />
-<br/><br/>
+<details>
+<summary><b>🎓 Learnova</b>: AI learning and interview platform</summary>
+<br/>
 
-</td>
+AI quizzes, a learning chatbot, case evaluation and resume-aware mock interviews.
 
-<td width="50%" align="center">
-    <h3>🧰 Tools & Platforms</h3>
-    <img src="https://skillicons.dev/icons?i=git,vscode,andriodstudio" />
-</td>
-</tr>
+`React` `TypeScript` `FastAPI` `PostgreSQL` `Groq`
+</details>
+
+<details>
+<summary><b>🧠 MindCare Navigator</b>: IEEE conference paper</summary>
+<br/>
+
+Co-authored research on an AI-based mental health support chatbot.
+</details>
+
+## 🛠️ Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>💻 Languages</h3>
+      <img alt="Java, Kotlin, Dart, Python, TypeScript" src="https://skillicons.dev/icons?i=java,kotlin,dart,python,ts" />
+    </td>
+    <td align="center" width="50%">
+      <h3>📚 Frameworks</h3>
+      <img alt="Flutter, React, FastAPI" src="https://skillicons.dev/icons?i=flutter,react,fastapi" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🗄️ Databases</h3>
+      <img alt="Firebase, MySQL, PostgreSQL, Supabase" src="https://skillicons.dev/icons?i=firebase,mysql,postgres,supabase" />
+    </td>
+    <td align="center">
+      <h3>🧰 Tools and Cloud</h3>
+      <img alt="Git, VS Code, Android Studio, Vercel" src="https://skillicons.dev/icons?i=git,vscode,androidstudio,vercel" />
+    </td>
+  </tr>
 </table>
-</p>
 
 ## 📊 GitHub Stats
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Vinay-ops&theme=dark" alt="GitHub Streak" /></a>
-
----
-
-## ❤️ Support Me
+<p align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Vinay-ops&theme=tokyonight&hide_border=true" />
+</p>
 
 <p align="center">
-  <a href="https://vinaybhogal.vercel.app/">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200"/>
-  </a>
+  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Vinay-ops&theme=tokyo-night&hide_border=true&area=true" />
 </p>
+
+### 🐍 Snake eating my contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinay-ops/Vinay-ops/output/snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Vinay-ops/Vinay-ops/output/snake.svg" />
+  </picture>
+</p>
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://vinaybhogal.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:vbhogal5@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vinay-bhogal-78a623319"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" /></a>
+  <a href="https://github.com/Vinay-ops"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.instagram.com/vinaybhogal"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img alt="Open to collaborate" src="https://img.shields.io/badge/🤝_Open_to_Collab-App_Development-1e1e2e?style=for-the-badge" />
+  <img alt="Vigilante" src="https://img.shields.io/badge/🥷_Vigilante-Secret-1e1e2e?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Vinay-ops&style=flat-square&color=blue" />
+</p>
+
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=120&section=footer" />
