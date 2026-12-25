@@ -35,6 +35,12 @@ object Vinay {
 
 <br clear="all" />
 
+<p align="center">
+  <img width="100%" alt="Animated terminal: Vinay Bhogal, app developer, open to collaborate" src="./terminal.svg" />
+</p>
+
+<br clear="all" />
+
 ## 🚀 Featured Projects
 
 > Click a project to expand it.
@@ -92,20 +98,24 @@ Co-authored research on an AI-based mental health support chatbot.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Vinay-ops&theme=tokyonight&hide_border=true" />
+  <img width="100%" alt="Contribution overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vinay-ops&theme=tokyonight&animation=draw&duration=2" />
 </p>
+
+<p align="center">
+  <img width="49%" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vinay-ops&theme=tokyonight&animation=stagger" />
+  <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Vinay-ops&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="32%" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vinay-ops&theme=tokyonight&animation=rise" />
+  <img width="32%" alt="Languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vinay-ops&theme=tokyonight&animation=rise" />
+  <img width="32%" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Vinay-ops&theme=tokyonight&timeZone=Asia/Kolkata&animation=rise" />
+</p>
+
+### 📈 Contribution Graph
 
 <p align="center">
   <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Vinay-ops&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-### 🐍 Snake eating my contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinay-ops/Vinay-ops/output/snake-dark.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Vinay-ops/Vinay-ops/output/snake.svg" />
-  </picture>
 </p>
 
 ## 🤝 Let's Connect
